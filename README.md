@@ -1,2 +1,7 @@
-# omaxar-groups-website
-Official static website for OMAXAR Groups LLP - Innovate • Empower • Expand. Multi-business consultancy: ECS Core (HR &amp; Recruitment), Tech Solutions, and Project Consultation.
+# OMAXAR Groups LLP Website
+
+Official static website.
+
+Innovate • Empower • Expand
+
+Hosted via GitHub Pages.
